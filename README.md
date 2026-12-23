@@ -20,7 +20,7 @@ Right now I'm exploring diffusion and flow models for generation, and how LLM-ba
 
 - **Generative models:** GANs, VAEs, AEs and more
 - **Deep learning:** FNNs, CNNs, RNNs, LSTMs, GRUs and more
-- **Classical ML:** linear and logistic regression, SVMs, k-means, k-NN, decision trees and more
+- **Classical ML:** Linear and Logistic Regression, SVMs, k-means, k-NN, Decision Trees and more
 
 ## Mathematics
 
