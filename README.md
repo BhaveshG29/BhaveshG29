@@ -50,7 +50,7 @@ Right now I'm exploring diffusion and flow models for generation, and how LLM-ba
       <b>Rust</b>
     </td>
     <td>
-      Candle&nbsp;·&ensp;Axum&nbsp;·&ensp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhaveshG29/BhaveshG29/main/assets/logos/tokio-dark.svg"><img src="https://raw.githubusercontent.com/tokio-rs/website/71cdb3858fbb943843e8cf0e8baf547fe22180f7/public/img/icons/tokio.svg" width="20" height="20" align="absmiddle" alt=""></picture>&nbsp;Tokio&nbsp;·&ensp;Serde&nbsp;·&ensp;Rayon&nbsp;·&ensp;rand
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/huggingface/huggingface-original.svg" width="20" height="20" align="absmiddle" alt="">&nbsp;Candle&nbsp;·&ensp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BhaveshG29/BhaveshG29/main/assets/logos/tokio-dark.svg"><img src="https://raw.githubusercontent.com/tokio-rs/website/71cdb3858fbb943843e8cf0e8baf547fe22180f7/public/img/icons/tokio.svg" width="20" height="20" align="absmiddle" alt=""></picture>&nbsp;Axum, Tokio&nbsp;·&ensp;Serde&nbsp;·&ensp;Rayon&nbsp;·&ensp;rand
     </td>
   </tr>
   <tr>
