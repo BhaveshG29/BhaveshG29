@@ -26,7 +26,7 @@ Right now I'm exploring diffusion and flow models for generation, and how LLM-ba
 
 | Area | Courses |
 | --- | --- |
-| Linear algebra & calculus | Linear Algebra · Matrix Calculus · Vector and Multivariate Calculus |
+| Linear algebra & calculus | Linear Algebra · Vector and Multivariate Calculus · Matrix Calculus |
 | Analysis | Real Analysis · Measure Theory |
 | Probability | Measure-Theoretic Probability · Stochastic Processes · Stochastic Differential Equations |
 | Optimization & numerics | Convex Optimization · Numerical Analysis |
